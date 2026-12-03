@@ -58,7 +58,7 @@
 - Netflixの広告つきプランでできないこと：ダウンロード・見られない作品・画質の違い（使用済み 2026-11-26, articles/netflix-ad-supported-plan-limitations-download-quality.html）
 - U-NEXTのポイントの使い道：毎月のポイントで見られるもの・期限・損しない使い方（使用済み 2026-11-28, articles/unext-points-usage-expiry-how-to-spend.html）
 - DMM TVとDMMプレミアムの違い：料金・見放題の範囲・ほかのDMMサービスとの関係（使用済み 2026-11-30, articles/dmm-tv-vs-dmm-premium-difference-price-range.html）
+- Amazonプライムビデオの見放題とレンタルの見分け方：うっかり有料を防ぐ確認ポイント（使用済み 2026-12-03, articles/amazon-prime-video-included-vs-rental-how-to-tell.html）
 
 ## 未使用（この順番で使っていく。無くなったら似た方向性で追加する）
-- Amazonプライムビデオの見放題とレンタルの見分け方：うっかり有料を防ぐ確認ポイント
 - VODのオリジナル作品・独占配信の見分け方：配信終了・移籍で見られなくなる前に確認したいこと
