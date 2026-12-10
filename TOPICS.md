@@ -61,9 +61,9 @@
 - Amazonプライムビデオの見放題とレンタルの見分け方：うっかり有料を防ぐ確認ポイント（使用済み 2026-12-03, articles/amazon-prime-video-included-vs-rental-how-to-tell.html）
 - VODのオリジナル作品・独占配信の見分け方：配信終了・移籍で見られなくなる前に確認したいこと（使用済み 2026-12-05, articles/vod-original-exclusive-titles-how-to-tell-before-removal.html）
 - クラウドソーシングの手数料の仕組み：システム利用料・振込手数料を引いた手取りの考え方（使用済み 2026-12-07, articles/crowdsourcing-fee-structure-system-fee-transfer-fee-take-home.html）
+- Disney+のプランの違い：料金・画質・同時視聴・ダウンロードの条件の整理（使用済み 2026-12-10, articles/disney-plus-plan-difference-price-quality-simultaneous-download.html）
 
 ## 未使用（この順番で使っていく。無くなったら似た方向性で追加する）
-- Disney+のプランの違い：料金・画質・同時視聴・ダウンロードの条件の整理
 - 在宅ワークの契約書・発注書で確認したい項目：業務範囲・修正回数・支払い期日・著作権の扱い
 - Huluの解約手順：支払い方法ごとの解約場所と解約後に見られる期間
 - 在宅ワークの報酬の受け取り方：出金の条件・振込のタイミング・手数料を抑える考え方
