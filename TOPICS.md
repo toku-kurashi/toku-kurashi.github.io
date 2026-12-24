@@ -67,9 +67,9 @@
 - 在宅ワークの報酬の受け取り方：出金の条件・振込のタイミング・手数料を抑える考え方（使用済み 2026-12-17, articles/remote-work-payment-receiving-withdrawal-conditions-timing-fees.html）
 - VODの支払い方法を変更するときの注意点：カードの更新・キャリア決済・アプリ内課金の切り替え（使用済み 2026-12-19, articles/vod-payment-method-change-card-update-carrier-billing-in-app-purchase.html）
 - 在宅ワークの本人確認・口座登録の進め方：必要な書類・審査にかかる時間・登録名義で気をつけたい点（使用済み 2026-12-21, articles/remote-work-identity-verification-bank-account-registration-documents-review-time-name.html）
+- U-NEXTの解約手順：解約と退会の違い・支払い方法ごとの手続き場所・ポイントの扱い（使用済み 2026-12-24, articles/unext-cancellation-steps-cancel-vs-withdrawal-by-payment-method-points.html）
 
 ## 未使用（この順番で使っていく。無くなったら似た方向性で追加する）
-- U-NEXTの解約手順：解約と退会の違い・支払い方法ごとの手続き場所・ポイントの扱い
 - 在宅ワークのテストライティング・トライアル案件の見方：報酬の有無・本採用の条件・断るときの考え方
 - VODの身に覚えのない請求を確認する方法：明細の見方・重複契約・家族の登録の確かめ方
 - 在宅ワークの源泉徴収のしくみ：引かれる報酬の種類・支払調書・確定申告での扱い
